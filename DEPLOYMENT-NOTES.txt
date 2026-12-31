@@ -1,9 +1,0 @@
-CLEAN REPLACEMENT - BITSTICK TECHNOLOGIES
-1. Create backup branch before changes.
-2. Preserve existing CNAME file and GitHub Pages settings. This ZIP intentionally does not include CNAME.
-3. Upload included website files to the published branch/root.
-4. IMPORTANT: Upload does not delete legacy files. Delete old blog, services, locations, case-studies directories and obsolete files separately from main.
-5. Verify hello@bitstick.co.in is monitored; contact uses mailto links, not a form backend.
-6. Confirm actual Tenant Perimeter product features, ownership, availability and claims before publication.
-7. Verify Pages deployment and that retired URLs return 404.
-8. GitHub Pages may still redirect HTTP to HTTPS or noncanonical hostnames; these are normal domain redirects, not legacy content redirects.
